@@ -1,0 +1,32 @@
+{
+  "title": "SmartParking Türkiye: Zero-CAPEX Urban Mobility, OCPP 2.0.1 EV Dynamic Load Balancing & 3D Spatial ML Platform",
+  "upload_type": "software",
+  "description": "SmartParking Türkiye is a Zero-CAPEX deep-tech urban mobility operating system, closed-loop OCPP 2.0.1 3-phase EV Dynamic Load Balancing (DLB) engine, NVIDIA CUDA (sm_89) occupancy forecasting pipeline, TÜBİTAK BİLGEM Bilge Turkish intent/RAG suite, and 81-province 3D Digital Twin platform with STM32/ESP32 IoT sensor nodes. Live portal: https://smartparking-amasya.tech",
+  "creators": [
+    {
+      "name": "Aydıntepe, Muhammed Efe",
+      "affiliation": "Amasya University, Department of Computer Engineering",
+      "orcid": "0009-0009-9789-5149"
+    }
+  ],
+  "keywords": [
+    "smart-parking",
+    "ocpp-2.0.1",
+    "dynamic-load-balancing",
+    "anpr",
+    "cuda",
+    "3d-spatial-ml",
+    "digital-twin",
+    "stm32",
+    "esp32",
+    "turkiye"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://smartparking-amasya.tech",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}
